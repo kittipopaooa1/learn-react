@@ -1,0 +1,33 @@
+form{
+    display: flex;
+    align-items: center;
+}
+.container{
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px;
+}
+input{
+    border: 1.5px solid black;
+    border-radius: 5px;
+    flex-grow: 1;
+    margin: 10px;
+    padding: 5px;
+}
+.btn-save{
+    margin:10px;
+    padding: 7px;
+    background-color: rgb(182, 137, 23);
+}
+.btn-save:disabled{
+    background-color: grey;
+}
+input:focus{
+    outline: none;
+}
+select{
+    padding: 5px;
+    border-radius: 5px;
+    outline: none;
+}

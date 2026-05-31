@@ -1,0 +1,22 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    margin: auto;
+    padding: 0px 10px;
+    font-size: 20px;
+    border-bottom: 3px solid;
+    background-color: grey;
+}
+.ThemeButton{
+  background : gray;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 2.5px solid #000;
+}
+.TextColor{
+    color: white;
+}
